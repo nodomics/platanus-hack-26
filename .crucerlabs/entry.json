@@ -41,37 +41,46 @@
     "label": "MULTIPLAYER",
     "note": "Santiago de Chile · 2026"
   },
-  "cover": "nodomics-hub-flujo.webp",
+  "cover": "santiago-ganador.webp",
   "blocks": [
     {
-      "type": "timeline",
-      "span": "half",
-      "kicker": "01 // bitácora",
-      "title": "El fin de semana",
+      "type": "stats",
       "items": [
         {
-          "time": "sáb 14:58",
-          "title": "Arranque"
+          "value": "1º",
+          "label": "track Multiplayer"
         },
         {
-          "time": "19:00",
-          "title": "Hub y feed integrados"
+          "value": "36 h",
+          "label": "para construirlo"
         },
         {
-          "time": "21:30",
-          "title": "Flujos guardados en la cuenta"
+          "value": "3",
+          "label": "personas"
         },
         {
-          "time": "dom 01:30",
-          "title": "MCP del motor"
+          "value": "157",
+          "label": "commits en el fin de semana"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "span": "half",
+      "kicker": "01 // cómo llegamos",
+      "title": "De CDMX a la final",
+      "items": [
+        {
+          "title": "Junio 2026 · Ciudad de México",
+          "body": "Con Ikarus ganamos AI Security y quedamos segundos en la general, a 0.03 puntos. Eso nos dio el pase a la final."
         },
         {
-          "time": "03:30",
-          "title": "Panel del agente"
+          "title": "18 de noviembre · el vuelo",
+          "body": "De la Ciudad de México a Santiago de Chile."
         },
         {
-          "time": "15:30",
-          "title": "Hosteo activo"
+          "title": "20 de noviembre · la final",
+          "body": "36 horas para construir Nodomics. Ganamos el track Multiplayer."
         }
       ]
     },
@@ -97,8 +106,27 @@
     },
     {
       "type": "gallery",
-      "kicker": "03 // capturas",
-      "title": "Galería",
+      "kicker": "03 // fotos",
+      "title": "El viaje",
+      "items": [
+        {
+          "src": "santiago-ganador.webp",
+          "caption": "ganadores del track Multiplayer, team-48"
+        },
+        {
+          "src": "santiago-equipo.webp",
+          "caption": "en Santiago, con la bandera"
+        },
+        {
+          "src": "santiago-vuelo.webp",
+          "caption": "MEX → SCL, 18 de noviembre"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "04 // capturas",
+      "title": "Lo que construimos",
       "items": [
         {
           "src": "nodomics-editor-flujo.webp",
