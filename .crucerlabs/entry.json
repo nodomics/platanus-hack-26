@@ -33,7 +33,7 @@
     },
     {
       "label": "commits",
-      "value": "157 en el fin de semana"
+      "value": "312 en el fin de semana"
     }
   ],
   "highlight": {
@@ -43,6 +43,16 @@
   },
   "cover": "santiago-ganador.webp",
   "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // contexto",
+      "title": "La última parada del tour",
+      "body": [
+        "Platanus Hack 26 fue un circuito de cinco hackatones por Latinoamérica: Buenos Aires, Ciudad de México, Bogotá, Caracas y, al final, Santiago de Chile, con Buk. La parada de Santiago reunió a 200 hackers durante 36 horas, del 20 al 22 de noviembre, y el premio mayor eran vuelos a San Francisco.",
+        "Llegamos como team-48, tres personas de Querétaro, con una base que ya existía: la prueba de concepto de Nodomics de octubre, con el protocolo, el motor y el editor de nodos. En el fin de semana construimos lo que la vuelve un producto compartido: cuentas y flujos guardados en Supabase, el hub para publicar y versionar flujos, el feed \"Para ti\", el servicio del agente con Claude y el servidor MCP que le deja armar y probar flujos en un borrador.",
+        "Cada decisión quedó escrita: el repositorio pasó de 17 a 34 ADRs en esos dos días y el equipo hizo 312 commits. Nodomics ganó el primer lugar del track Multiplayer."
+      ]
+    },
     {
       "type": "stats",
       "items": [
@@ -59,7 +69,7 @@
           "label": "personas"
         },
         {
-          "value": "157",
+          "value": "312",
           "label": "commits en el fin de semana"
         }
       ]
@@ -67,7 +77,7 @@
     {
       "type": "list",
       "span": "half",
-      "kicker": "01 // cómo llegamos",
+      "kicker": "02 // cómo llegamos",
       "title": "De CDMX a la final",
       "items": [
         {
@@ -77,16 +87,12 @@
         {
           "title": "18 de noviembre · el vuelo",
           "body": "De la Ciudad de México a Santiago de Chile."
-        },
-        {
-          "title": "20 de noviembre · la final",
-          "body": "36 horas para construir Nodomics. Ganamos el track Multiplayer."
         }
       ]
     },
     {
       "type": "people",
-      "kicker": "02 // quién compitió",
+      "kicker": "03 // quién compitió",
       "title": "Equipo",
       "people": [
         {
@@ -106,7 +112,7 @@
     },
     {
       "type": "gallery",
-      "kicker": "03 // fotos",
+      "kicker": "04 // fotos",
       "title": "El viaje",
       "items": [
         {
@@ -125,7 +131,7 @@
     },
     {
       "type": "gallery",
-      "kicker": "04 // capturas",
+      "kicker": "05 // capturas",
       "title": "Lo que construimos",
       "items": [
         {
