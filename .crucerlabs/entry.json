@@ -1,0 +1,127 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "kind": "hack",
+  "slug": "platanus-hack-26-santiago",
+  "title": "Platanus Hack 26 · Santiago",
+  "area": "Multiplayer",
+  "status": "1er lugar · Multiplayer",
+  "year": 2026,
+  "tagline": "La final del LATAM Tour. 36 horas en Santiago para construir Nodomics, un editor de datos por nodos con hub y agente, y ganamos el track Multiplayer.",
+  "links": [
+    {
+      "label": "ver el proyecto: Nodomics →",
+      "url": "/builds/nodomics"
+    },
+    {
+      "label": "/github ↗",
+      "url": "https://github.com/platanus-hack/platanus-hack-26-cl-team-48"
+    }
+  ],
+  "facts": [
+    {
+      "label": "sede",
+      "value": "Santiago, Chile · ft. Buk"
+    },
+    {
+      "label": "resultado",
+      "value": "1º · track Multiplayer"
+    },
+    {
+      "label": "cómo llegamos",
+      "value": "2º global en CDMX con Ikarus"
+    },
+    {
+      "label": "commits",
+      "value": "157 en el fin de semana"
+    }
+  ],
+  "highlight": {
+    "value": "1º",
+    "label": "MULTIPLAYER",
+    "note": "Santiago de Chile · 2026"
+  },
+  "cover": "nodomics-hub-flujo.webp",
+  "blocks": [
+    {
+      "type": "timeline",
+      "span": "half",
+      "kicker": "01 // bitácora",
+      "title": "El fin de semana",
+      "items": [
+        {
+          "time": "sáb 14:58",
+          "title": "Arranque"
+        },
+        {
+          "time": "19:00",
+          "title": "Hub y feed integrados"
+        },
+        {
+          "time": "21:30",
+          "title": "Flujos guardados en la cuenta"
+        },
+        {
+          "time": "dom 01:30",
+          "title": "MCP del motor"
+        },
+        {
+          "time": "03:30",
+          "title": "Panel del agente"
+        },
+        {
+          "time": "15:30",
+          "title": "Hosteo activo"
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "kicker": "02 // quién compitió",
+      "title": "Equipo",
+      "people": [
+        {
+          "name": "Diego Cruz",
+          "handle": "SebasCrucer"
+        },
+        {
+          "name": "Gabriel Gudiño",
+          "handle": "Gabriels114"
+        },
+        {
+          "name": "Arturo Cantú",
+          "handle": "Cantuuuu"
+        }
+      ],
+      "span": "half"
+    },
+    {
+      "type": "gallery",
+      "kicker": "03 // capturas",
+      "title": "Galería",
+      "items": [
+        {
+          "src": "nodomics-editor-flujo.webp",
+          "caption": "el editor"
+        },
+        {
+          "src": "nodomics-inicio.webp",
+          "caption": "el hub"
+        },
+        {
+          "src": "nodomics-hub-flujo.webp",
+          "caption": "un flujo publicado"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "kind": "build",
+      "slug": "nodomics"
+    },
+    {
+      "kind": "hack",
+      "slug": "platanus-hack-26-cdmx"
+    }
+  ]
+}
