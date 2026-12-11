@@ -1,13 +1,27 @@
 {
-  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
   "kind": "hack",
   "slug": "platanus-hack-26-santiago",
-  "title": "Platanus Hack 26 · Santiago",
-  "area": "Multiplayer",
-  "status": "1er lugar · Multiplayer",
-  "year": 2026,
+  "name": "Platanus Hack 26 · Santiago",
+  "description": "La final del LATAM Tour. 36 horas en Santiago para construir Nodomics, un editor de datos por nodos con hub y agente, y ganamos el track Multiplayer.",
   "date": "2026-11-20",
-  "tagline": "La final del LATAM Tour. 36 horas en Santiago para construir Nodomics, un editor de datos por nodos con hub y agente, y ganamos el track Multiplayer.",
+  "keywords": [
+    "Multiplayer"
+  ],
+  "image": "santiago-ganador.webp",
+  "badges": [
+    "1er lugar · Multiplayer"
+  ],
+  "related": [
+    {
+      "kind": "build",
+      "slug": "nodomics"
+    },
+    {
+      "kind": "hack",
+      "slug": "platanus-hack-26-cdmx"
+    }
+  ],
   "links": [
     {
       "label": "ver el proyecto: Nodomics →",
@@ -41,7 +55,6 @@
     "label": "MULTIPLAYER",
     "note": "Santiago de Chile · 2026"
   },
-  "cover": "santiago-ganador.webp",
   "blocks": [
     {
       "type": "text",
@@ -147,16 +160,6 @@
           "caption": "un flujo publicado"
         }
       ]
-    }
-  ],
-  "related": [
-    {
-      "kind": "build",
-      "slug": "nodomics"
-    },
-    {
-      "kind": "hack",
-      "slug": "platanus-hack-26-cdmx"
     }
   ]
 }
