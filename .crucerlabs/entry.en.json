@@ -1,0 +1,166 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
+  "inLanguage": "en",
+  "kind": "hack",
+  "slug": "platanus-hack-26-santiago",
+  "name": "Platanus Hack 26 · Santiago",
+  "description": "The LATAM Tour final. 36 hours in Santiago to build Nodomics, a node-based data editor with a hub and an agent, and we won the Multiplayer track.",
+  "date": "2026-11-20",
+  "keywords": [
+    "Multiplayer"
+  ],
+  "image": "santiago-ganador.webp",
+  "badges": [
+    "1st place · Multiplayer"
+  ],
+  "related": [
+    {
+      "kind": "build",
+      "slug": "nodomics"
+    },
+    {
+      "kind": "hack",
+      "slug": "platanus-hack-26-cdmx"
+    }
+  ],
+  "links": [
+    {
+      "label": "see the project: Nodomics →",
+      "url": "/builds/nodomics"
+    },
+    {
+      "label": "/github ↗",
+      "url": "https://github.com/platanus-hack/platanus-hack-26-cl-team-48"
+    }
+  ],
+  "facts": [
+    {
+      "label": "venue",
+      "value": "Santiago, Chile · ft. Buk"
+    },
+    {
+      "label": "result",
+      "value": "1st · Multiplayer track"
+    },
+    {
+      "label": "how we got there",
+      "value": "2nd overall in CDMX with Ikarus"
+    },
+    {
+      "label": "commits",
+      "value": "312 over the weekend"
+    }
+  ],
+  "highlight": {
+    "value": "1st",
+    "label": "MULTIPLAYER",
+    "note": "Santiago, Chile · 2026"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // context",
+      "title": "The tour's last stop",
+      "body": [
+        "Platanus Hack 26 was a circuit of five hackathons across Latin America: Buenos Aires, Mexico City, Bogotá, Caracas and, last, Santiago, Chile, with Buk. The Santiago stop brought together 200 hackers for 36 hours, November 20 to 22, and the grand prize was flights to San Francisco.",
+        "We arrived as team-48, three people from Querétaro, with a foundation that already existed: the Nodomics proof of concept from October, with the protocol, the engine and the node editor. Over the weekend we built what makes it a shared product: accounts and workflows stored in Supabase, the hub to publish and version workflows, the \"For you\" feed, the agent service with Claude and the MCP server that lets it build and test workflows in a draft.",
+        "Every decision was written down: the repository went from 17 to 34 ADRs in those two days, and the team made 312 commits. Nodomics won first place in the Multiplayer track."
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "1st",
+          "label": "Multiplayer track"
+        },
+        {
+          "value": "36 h",
+          "label": "to build it"
+        },
+        {
+          "value": "3",
+          "label": "people"
+        },
+        {
+          "value": "312",
+          "label": "commits over the weekend"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "span": "half",
+      "kicker": "02 // how we got there",
+      "title": "From CDMX to the final",
+      "items": [
+        {
+          "title": "June 2026 · Mexico City",
+          "body": "With Ikarus we won AI Security and came second overall, 0.03 points behind. That earned us a spot in the final."
+        },
+        {
+          "title": "November 18 · the flight",
+          "body": "From Mexico City to Santiago, Chile."
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "kicker": "03 // who competed",
+      "title": "Team",
+      "people": [
+        {
+          "name": "Diego Cruz",
+          "handle": "SebasCrucer"
+        },
+        {
+          "name": "Gabriel Gudiño",
+          "handle": "Gabriels114"
+        },
+        {
+          "name": "Arturo Cantú",
+          "handle": "Cantuuuu"
+        }
+      ],
+      "span": "half"
+    },
+    {
+      "type": "gallery",
+      "kicker": "04 // photos",
+      "title": "The trip",
+      "items": [
+        {
+          "src": "santiago-ganador.webp",
+          "caption": "Multiplayer track winners, team-48"
+        },
+        {
+          "src": "santiago-equipo.webp",
+          "caption": "in Santiago, with the flag"
+        },
+        {
+          "src": "santiago-vuelo.webp",
+          "caption": "MEX → SCL, November 18"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "05 // screenshots",
+      "title": "What we built",
+      "items": [
+        {
+          "src": "nodomics-editor-flujo.webp",
+          "caption": "the editor"
+        },
+        {
+          "src": "nodomics-inicio.webp",
+          "caption": "the hub"
+        },
+        {
+          "src": "nodomics-hub-flujo.webp",
+          "caption": "a published workflow"
+        }
+      ]
+    }
+  ]
+}
